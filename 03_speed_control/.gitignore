@@ -1,0 +1,5 @@
+/slprj/
+/*.slxc
+/*.slx.autosave
+/results/*/*.mat
+/results/*/*.slx
