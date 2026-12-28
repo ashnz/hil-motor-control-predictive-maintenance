@@ -1,0 +1,7 @@
+.tools/
+generated/
+*.dll
+*.pdb
+*.lib
+*.npy
+*_loop.csv
